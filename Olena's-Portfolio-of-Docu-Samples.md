@@ -15,5 +15,8 @@ Here is my documentation.
 
 [oderzhko@gmail.com](mailto:oderzhko@gmail.com)
 
-<a href="mailto:oderzhko@gmail.com?"><img src="https://img.shields.io/badge/gmail-%23DD0031.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
-[oderzhko@outlook.com](mailto:oderzhko@gmail.com)
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
