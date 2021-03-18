@@ -10,3 +10,5 @@ Here is my documentation.
 ![This is Mario.](https://github.com/oderzhko/user-assistance-olena/blob/main/mario03.jpg)
 
 [oderzhko@gmail.com](mailto:oderzhko@gmail.com)
+
+<a href="mailto:oderzhko@gmail.com?"><img src="https://img.shields.io/badge/gmail-%23DD0031.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
