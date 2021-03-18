@@ -1,4 +1,7 @@
-[oderzhko@gmail.com](mailto:wiebe.locher@gmail.com)# Title of my document
+# Table of Content
+1. [#Title 1](Title-of-my-document)
+
+# Title of my document
 
 ## Sub-title of my document
 
