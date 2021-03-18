@@ -6,3 +6,5 @@ Here is my documentation.
 
 |column 1|column 2|column 3|
 ---|---|---
+
+![This is Mario.](https://github.com/oderzhko/user-assistance-olena/blob/main/mario03.jpg)
