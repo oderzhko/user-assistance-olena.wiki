@@ -27,4 +27,4 @@ In case you need to sum up the price of a sandwitch (2$) with a cup of coffee (1
 
 ![The 1+2 image](https://github.com/oderzhko/Calculator-Project/blob/main/calculator%20mobile.jpg)
 
-As a result, 17 is displayed.
+As a result, 3 is displayed.
