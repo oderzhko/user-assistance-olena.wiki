@@ -18,10 +18,10 @@ To start using the Calculator on your mobile, do the following:
 1. Perform the required calculation using a combination of number keys and arithmetic operator keys meant for **addition**, **subtraction** (like **+**, **-**) etc.
 
 ### Example
-In case you need to sum up the price of a sandwitch (12 $) with a cup of coffee (5 $), please do the following:
-1. To perform addition, tap 12
+In case you need to sum up the price of a sandwitch (2$) with a cup of coffee (1$), please do the following:
+1. To perform addition, tap 2
 
-1. Tap the **_+_** key and then 5
+1. Tap the **_+_** key and then 1
 
 1. To get the result, tap the **_=_** key
 
